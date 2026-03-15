@@ -1,0 +1,32 @@
+<div class="list-container">
+    <h2>Registered Users</h2>
+    <button routerLink="/" class="btn-back">⬅ Back to Menu</button>
+    
+    <table class="user-table">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Surname</th>
+                <th>Actions</th> </tr>
+        </thead>
+        <tbody>
+            @for (user of (users$ | async); track user.id) {
+                <tr>
+                    <td>{{ user.name }}</td>
+                    <td>{{ user.surname }}</td>
+                    <td>
+                        <button class="btn-delete" (click)="$event.stopPropagation(); deleteUser(user.id)">
+                            Delete
+                        </button>
+                    </td>
+                </tr>
+            } @empty {
+                <tr>
+                    <td colspan="3" class="empty-message">
+                        Connecting to Java backend or no users found...
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

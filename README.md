@@ -1,59 +1,27 @@
-# UserManagementUi
+# User Management System - Frontend
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.2.
+A web interface built with **Angular** that allows users to register and interact with a backend User Management API.
 
-## Development server
+## 🚀 Features
+* **Reactive Forms:** Used for user registration with real-time validation logic.
+* **HttpClient:** Handles asynchronous communication with the Spring Boot backend.
+* **Component-Based Architecture:** Organized for maintainability and clear separation of logic.
 
-To start a local development server, run:
+## 🛠️ Tech Stack
+* **Framework:** Angular 21.2.0
+* **Language:** TypeScript/HTML
+* **Styling:** CSS3 
+* **Build Tool:** Angular CLI
 
-```bash
-ng serve
-```
+## ⚙️ Installation & Setup
+Important note: Ensure the Backend API is running on http://localhost:8080 before starting the frontend. The  Repository for the Backend API can be found [here](https://github.com/thomasoikon96/user-management). Afterwards, follow the steps below:
+1. Clone the repository.
+2. Ensure you have [Node.js](https://nodejs.org/) installed.
+3. Run `npm install` to install dependencies.
+4. Run `ng serve` for a dev server. 
+5. Navigate to `http://localhost:4200/` in your browser.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## 📁 Project Structure
+* `src/app/[component-name]/`: Each UI feature (like User Registration) is encapsulated in its own directory containing the logic, template, and styles.
+* `src/app/user.service.ts`: Shared services that handle the communication between the Angular frontend and the Spring Boot API.
+* `src/app/user.ts`: TypeScript interfaces for data consistency.
